@@ -63,5 +63,9 @@ void main() {
     await tester.tap(find.text('Contact'));
     await tester.pumpAndSettle();
     expect(find.text('Contact Us'), findsOneWidget);
+    await tester.scrollUntilVisible(find.text('Find Us'), 300);
+    expect(find.text('Find Us'), findsOneWidget);
+    await tester.scrollUntilVisible(find.text('Open in Maps'), 300);
+    expect(find.text('Open in Maps'), findsOneWidget);
   });
 }

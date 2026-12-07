@@ -96,6 +96,8 @@ class SantoriniCatalog {
       'Monday-Friday: 7:00 AM - 11:00 PM\nSaturday-Sunday: 6:00 AM - 1:00 PM';
   static const String mapsUrl =
       'https://maps.google.com/?q=km+4+Rte+Lafrane,+Sfax,+Tunisia';
+  static const String mapEmbedUrl =
+      'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3277.640924333669!2d10.723107475548943!3d34.7646370728973!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1301d30020cf33b9%3A0x73df5d828b546d46!2sSantorini%20coffee%20lounge!5e0!3m2!1sfr!2stn!4v1796636864545!5m2!1sfr!2stn';
 
   static const List<String> categories = [
     'ALL',

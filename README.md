@@ -17,6 +17,7 @@ A cross-platform Flutter application based on the Santorini Coffee Shop experien
 - Favorites and shared order-bag state.
 - Swipe-to-remove cart items and pickup/dine-in selection.
 - Gallery images and customer testimonials.
+- Embedded Santorini Coffee Lounge map and external "Open in Maps" action.
 - Direct phone, email, and map actions with `url_launcher`.
 - Validated inquiry form feedback.
 - Bundled assets with styled fallbacks when an image is unavailable.

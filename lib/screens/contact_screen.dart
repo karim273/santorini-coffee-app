@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
+import '../widgets/contact_map.dart';
 import '../models/coffee_product.dart';
 import '../models/contact_message.dart';
 import '../theme/santorini_theme.dart';
@@ -182,6 +183,43 @@ class _ContactScreenState extends State<ContactScreen> {
           icon: Icons.schedule_rounded,
           title: 'Opening Hours',
           body: SantoriniCatalog.shopHours,
+        ),
+        const SizedBox(height: 16),
+
+        Card(
+          clipBehavior: Clip.antiAlias,
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              const Padding(
+                padding: EdgeInsets.fromLTRB(16, 14, 16, 10),
+                child: Text(
+                  'Find Us',
+                  style: TextStyle(
+                    fontSize: 18,
+                    fontWeight: FontWeight.w800,
+                    color: SantoriniTheme.primaryBlue,
+                  ),
+                ),
+              ),
+              const SizedBox(
+                height: 280,
+                width: double.infinity,
+                child: ContactMap(),
+              ),
+              Align(
+                alignment: Alignment.centerRight,
+                child: TextButton.icon(
+                  onPressed: () => _launchExternal(
+                    Uri.parse(SantoriniCatalog.mapsUrl),
+                    'Could not open maps application.',
+                  ),
+                  icon: const Icon(Icons.directions_rounded),
+                  label: const Text('Open in Maps'),
+                ),
+              ),
+            ],
+          ),
         ),
         const SizedBox(height: 16),
 
