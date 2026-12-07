@@ -1,0 +1,11 @@
+Link GitHub:
+https://github.com/karim273/santorini-coffee-app
+
+Application Requirement Report Link:
+https://github.com/karim273/santorini-coffee-app/blob/main/docs/Application_Requirements_Specification_A4.pdf
+
+Presentaion Link:
+https://github.com/karim273/santorini-coffee-app/blob/main/docs/Santorini%20Coffee%20Shop.pdf
+
+Ai Usage Report Link:
+https://github.com/karim273/santorini-coffee-app/blob/main/docs/AI_Usage_report_A4.pdf
